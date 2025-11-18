@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Leave Requests Dashboard</title>
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+    <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/jquery-toast-plugin/1.3.2/jquery.toast.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="col-12">
+
+    <h1>Leave Requests Dashboard</h1>
+        <!-- <div class="card" id="employeeCard">
+        <h3>Employees</h3>
+        <p>Total: <span id="empCount">0</span></p>
+        </div> -->
+        <!-- <div id="employeeList" class="data-section"></div> -->
+
+
+
+    <div class="cards">
+        <div class="card" onclick="filterRequests('ALL')">
+            <h3>Total Requests</h3>
+            <p id="totalRequests">0</p>
+        </div>
+
+        <div class="card" onclick="filterRequests('Approved')">
+            <h3>Approved</h3>
+            <p id="approvedCount">0</p>
+        </div>
+
+        <div class="card" onclick="filterRequests('Pending')">
+            <h3>Pending</h3>
+            <p id="pendingCount">0</p>
+        </div>
+
+        <div class="card" onclick="filterRequests('Rejected')">
+            <h3>Rejected</h3>
+            <p id="rejectedCount">0</p>
+        </div>
+        <div class="card apply-card" onclick="openApplyForm()">
+            <h3>Apply Leave</h3>
+            <p>Click to Apply</p>
+        </div>
+        <div id="applyForm" class="form-popup">
+    <div class="form-container">
+        <h2>Apply Leave</h2>
+
+        <label>Employee Name</label>
+        <input type="text" id="empName" required>
+
+        <label>Leave Type</label>
+        <select id="leaveType">
+            <option>Sick Leave</option>
+            <option>Casual Leave</option>
+            <option>Earned Leave</option>
+        </select>
+        <label>Reason</label>
+        <textarea id="comments" name="comments" rows="2" cols="35" placeholder="Enter your Problem here"></textarea>
+        <label>From</label>
+        <input type="text" id="fromDate" required>
+
+        <label>To</label>
+        <input type="text" id="toDate" required>
+
+        <button onclick="submitLeave()">Submit</button>
+        <button class="close-btn" onclick="closeApplyForm()">Close</button>
+    </div>
+</div>
+    <div class="card" onclick="openApprovalSection()">
+    <h3>Leave Approval</h3>
+    <p>Pending Requests</p>
+    </div>
+    <div id="approvalSection" class="approval-popup">
+    <div class="approval-container">
+        <h2>Pending Leave Approvals</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Employee</th>
+                    <th>Leave Type</th>
+                    <th>Reason</th>
+                    <th>From</th>
+                    <th>To</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody id="approvalTable"></tbody>
+        </table>
+
+        <button onclick="closeApprovalSection()" class="close-btn">Close</button>
+    </div>
+</div>
+
+
+
+    </div>
+    <br/>
+    <div class="d-flex flex-row justify-content-between align-items-center mb-2">
+    <input type="text" id="searchInput" placeholder="Search leaves..." />
+    <div id="pagination" class="justify-content-end"></div>
+        </div>
+  <table id="leaveTable">
+        <thead>
+            <tr>
+            <th>Employee</th>
+            <th>Reason</th>
+            <th>Leave Type</th>
+            <th>From</th>
+            <th>To</th>
+            <th>Status</th>
+            
+        </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+     <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery-toast-plugin/1.3.2/jquery.toast.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="script_2.js"></script>
+</body>
+</html>

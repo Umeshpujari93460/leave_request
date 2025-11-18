@@ -1,0 +1,30 @@
+[
+    {
+        "employee": "John",
+        "type": "Sick Leave",
+        "from": "2025-01-05",
+        "to": "2025-01-06",
+        "status": "Approved"
+    },
+    {
+        "employee": "Sara",
+        "type": "Casual Leave",
+        "from": "2025-01-10",
+        "to": "2025-01-12",
+        "status": "Pending"
+    },
+    {
+        "employee": "David",
+        "type": "Earned Leave",
+        "from": "2025-01-15",
+        "to": "2025-01-18",
+        "status": "Rejected"
+    },
+    {
+        "employee": "Anita",
+        "type": "Sick Leave",
+        "from": "2025-01-08",
+        "to": "2025-01-09",
+        "status": "Approved"
+    }
+]

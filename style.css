@@ -1,0 +1,150 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background: #f8f8f8;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.cards {
+    display: flex;
+    gap: 5px;
+    justify-content: center;
+    flex-wrap: nowrap;
+}
+
+.card {
+    background: white;
+    padding: 10px;
+    border-radius: 10px;
+    width: 200px;
+    box-shadow: 0 0 10px #ccc;
+    text-align: center;
+}
+
+table {
+    width: 100%;
+    margin-top: 30px;
+    background: white;
+    border-collapse: collapse;
+}
+
+table th, table td {
+    padding: 15px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+table th {
+    background-color: #222;
+    color: white;
+}
+.approve-btn {
+    padding: 6px 12px;
+    background: green;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+.reject-btn {
+    padding: 6px 12px;
+    background: red;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    margin-left: 5px;
+}
+.form-popup {
+    display: none;
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.5);
+}
+
+.form-container {
+    background: white;
+    width: 350px;
+    margin: auto;
+    padding: 20px;
+    border-radius: 10px;
+    overflow-y: scroll;
+}
+
+.form-container input, .form-container select {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+}
+
+.form-container button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    
+}
+
+.close-btn {
+    background: gray;
+    color: white;
+}
+.approval-popup {
+    display: none;
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+}
+
+.approval-container {
+    background: white;
+    width: 600px;
+    margin: 60px auto;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.approval-container table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.approval-container th, td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+}
+
+.close-btn {
+    margin-top: 10px;
+    width: 100%;
+    padding: 10px;
+    background: gray;
+    color: white;
+    border-radius: 5px;
+}
+.leave-card {
+    overflow-y: auto;
+    
+}
+#pagination {
+    margin-top: 10px;
+}
+
+.page-btn {
+    padding: 6px 12px;
+    margin: 3px;
+    border: none;
+    background: #ddd;
+    cursor: pointer;
+}
+
+.page-btn.active {
+    background: #4CAF50;
+    color: white;
+    font-weight: bold;
+}
